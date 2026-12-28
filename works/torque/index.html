@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flange Torque Reports | Satish Gubbala</title>
+<meta name="description" content="A web tool that reads a piping drawing, tags every flange joint and makes the torque report.">
+<link rel="canonical" href="https://satish-gubbala.github.io/works/torque/">
+<meta property="og:title" content="Flange Torque Reports">
+<meta property="og:description" content="A web tool that reads a piping drawing, tags every flange joint and makes the torque report.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://satish-gubbala.github.io/works/torque/">
+<meta property="og:image" content="https://satish-gubbala.github.io/images/torque-job.webp">
+<link rel="preload" href="../../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script src="../../swap.js"></script>
+<link rel="expect" href="#more" blocking="render">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+</head>
+<body class="work">
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <nav aria-label="Main">
+    <a class="name" href="../../">Satish Gubbala</a>
+    <a href="../../#works">Works</a>
+    <a href="../../#site">Site work</a>
+    <a href="../../#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="band open">
+    <p class="return"><a href="../../#works">All works</a></p>
+    <h1>Flange Torque Reports</h1>
+    <p class="lead">Reads a piping drawing, puts a tag on every flange joint, and makes the torque report.</p>
+
+    <dl class="meta">
+      <div><dt>Status</dt><dd>In use</dd></div>
+      <div><dt>Built with</dt><dd>Python</dd></div>
+      <div><dt>Runs on</dt><dd>One office PC</dd></div>
+      <div><dt>Makes</dt><dd>Excel report, marked PDF</dd></div>
+    </dl>
+  </section>
+  <div class="band covers"><img class="cover" src="../../images/torque-job.webp" width="1240" height="690" alt="Torque report page for a sample well, listing tags, number of joints, date, torque and technician for each pipe size"></div>
+  <i id="more"></i>
+  <section class="band tell">
+    <h2>Why I made it</h2>
+    <div>
+      <p>Every flange joint on a well needs a tag number, a torque value, a date and a technician in the report. One drawing can have dozens of joints, and each one had to be found, tagged and typed in by hand.</p>
+    </div>
+  </section>
+  <section class="band tell">
+    <h2>Time for one well</h2>
+    <div>
+      <dl class="times">
+        <div><dt>By hand</dt><dd>2 hours</dd></div>
+        <div><dt>With the tool</dt><dd>20 minutes</dd></div>
+      </dl>
+      <p class="note">This is for marking the drawing and making the torque report. It is my own estimate.</p>
+    </div>
+  </section>
+  <section class="band clip" aria-label="Short video">
+    <figure>
+      <video controls muted playsinline preload="none" width="1240" height="700" poster="../../clips/torque.webp" src="../../clips/torque.mp4" aria-label="Open a job, see the torque list, and move a tag on the drawing."></video>
+      <figcaption>Open a job, see the torque list, and move a tag on the drawing. 13 seconds, no sound, sample data.</figcaption>
+    </figure>
+  </section>
+  <section class="band tell">
+    <h2>How it works</h2>
+    <div>
+      <ol class="plan">
+        <li><span>Add the drawings and the material list</span></li>
+        <li><span>The website finds the flange joints and tags them</span></li>
+        <li><span>When it is not sure about a joint, it asks</span></li>
+        <li><span>An engineer checks the drawing and can move, add or delete any tag</span></li>
+        <li><span>Download the Excel torque report and the marked PDF</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band tell">
+    <h2>The letter is the pipe size</h2>
+    <div>
+      <p>So G04 is the fourth joint on 4 inch pipe.</p>
+      <ul class="sizes"><li><b>A</b>&frac12;&Prime;</li><li><b>B</b>&frac34;&Prime;</li><li><b>C</b>1&Prime;</li><li><b>D</b>1&frac12;&Prime;</li><li><b>E</b>2&Prime;</li><li><b>F</b>3&Prime;</li><li><b>G</b>4&Prime;</li><li><b>H</b>6&Prime;</li><li><b>I</b>8&Prime;</li></ul>
+    </div>
+  </section>
+  <section class="band shots" aria-label="Pictures">
+    <figure>
+      <img src="../../images/torque-edit.webp" width="1240" height="690" loading="lazy" alt="Sample piping drawing in the torque website, with a red numbered tag on each of the 28 flange joints">
+      <figcaption>A tag on every joint. This drawing is a sample made for the picture, not a real well.</figcaption>
+    </figure>
+    <figure>
+      <img src="../../images/torque-jobs.webp" width="1240" height="690" loading="lazy" alt="Job list of the torque website with six sample wells and their status">
+      <figcaption>Every job and its status, with sample wells</figcaption>
+    </figure>
+  </section>
+  <aside class="band next" aria-label="Next work">
+    <a href="../spool-tracker/" data-work><div><span>Next work</span><strong>Pipe Spool Tracker</strong></div><img src="../../images/spool-todo.webp" width="1400" height="876" loading="lazy" alt=""></a>
+  </aside>
+</main>
+<footer class="band blue" id="contact">
+  <h2>Contact me</h2>
+  <p>Ask about one of my tools, or tell me about a site job that takes too long by hand.</p>
+  <p class="go"><a class="btn" href="mailto:satishgubbala2408@gmail.com">Email me</a><a class="btn quiet" href="../../Satish-Gubbala-CV.pdf" download>Download my CV</a><a class="btn quiet" href="https://www.linkedin.com/in/satishgubbala2408" rel="me noopener">LinkedIn</a><a class="btn quiet" href="https://github.com/satishgubbala2408" rel="me noopener">GitHub</a></p>
+  <p class="end">&copy; 2026 Satish Gubbala. This is my personal site. It does not speak for any company named here.</p>
+</footer>
+<script src="../../vendor/gsap.min.js"></script>
+<script src="../../vendor/ScrollTrigger.min.js"></script>
+<script src="../../vendor/SplitText.min.js"></script>
+<script src="../../vendor/lenis.min.js"></script>
+<script src="../../main.js"></script>
+</body>
+</html>

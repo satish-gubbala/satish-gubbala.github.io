@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://satish-gubbala.github.io/sitemap.xml

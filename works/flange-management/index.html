@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flange Management | Satish Gubbala</title>
+<meta name="description" content="A web tool that finds flanges on a drawing, lets an engineer check them, and works out a preliminary bolt torque.">
+<link rel="canonical" href="https://satish-gubbala.github.io/works/flange-management/">
+<meta property="og:title" content="Flange Management">
+<meta property="og:description" content="A web tool that finds flanges on a drawing, lets an engineer check them, and works out a preliminary bolt torque.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://satish-gubbala.github.io/works/flange-management/">
+<meta property="og:image" content="https://satish-gubbala.github.io/images/flange-review.webp">
+<link rel="preload" href="../../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script src="../../swap.js"></script>
+<link rel="expect" href="#more" blocking="render">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+</head>
+<body class="work">
+<a class="skip" href="#main">Skip to the page</a>
+<header>
+  <nav aria-label="Main">
+    <a class="name" href="../../">Satish Gubbala</a>
+    <a href="../../#works">Works</a>
+    <a href="../../#site">Site work</a>
+    <a href="../../#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="band open">
+    <p class="return"><a href="../../#works">All works</a></p>
+    <h1>Flange Management</h1>
+    <p class="lead">Finds the flanges on a drawing, lets an engineer check each one, then works out a preliminary bolt torque.</p>
+
+    <dl class="meta">
+      <div><dt>Status</dt><dd>In testing</dd></div>
+      <div><dt>Built with</dt><dd>Python and Flask</dd></div>
+      <div><dt>Runs on</dt><dd>One PC, no internet</dd></div>
+      <div><dt>Standards</dt><dd>ASME B16.5, EN 1092-1</dd></div>
+    </dl>
+  </section>
+  <div class="band covers"><img class="cover" src="../../images/flange-review.webp" width="1386" height="1010" alt="Flange Management screen for checking the size, rating, face and type of each flange"></div>
+  <i id="more"></i>
+  <section class="band tell">
+    <h2>Why I made it</h2>
+    <div>
+      <p>Size, rating, face and type all change the bolt torque, so one wrong value gives a wrong torque. This tool shows how sure it is about each value, and it calculates nothing until an engineer has checked it.</p>
+    </div>
+  </section>
+  <section class="band clip" aria-label="Short video">
+    <figure>
+      <video controls muted playsinline preload="none" width="1240" height="776" poster="../../clips/flange.webp" src="../../clips/flange.mp4" aria-label="Fill in a missing rating, then accept the flange."></video>
+      <figcaption>Fill in a missing rating, then accept the flange. 10 seconds, no sound, sample data.</figcaption>
+    </figure>
+  </section>
+  <section class="band tell">
+    <h2>How it works</h2>
+    <div>
+      <ol class="plan">
+        <li><span>Upload the drawing</span></li>
+        <li><span>Check each flange it found, and fix what is wrong</span></li>
+        <li><span>Calculate the torque</span></li>
+        <li><span>Download the Excel or PDF report</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="band tell">
+    <h2>Before you bolt</h2>
+    <div>
+      <p>The torque values are preliminary. They must be checked against the licensed standard before anyone uses them on site.</p>
+    </div>
+  </section>
+  <section class="band shots" aria-label="Pictures">
+    <figure>
+      <img src="../../images/flange-drawings.webp" width="1386" height="970" loading="lazy" alt="Project page of Flange Management, with a box to upload drawings and a list of the next steps">
+      <figcaption>Upload the drawings, then follow the next steps</figcaption>
+    </figure>
+  </section>
+  <aside class="band next" aria-label="Next work">
+    <a href="../mto-sto/" data-work><div><span>Next work</span><strong>MTO to STO Audit Portal</strong></div><img src="../../images/portal-status.webp" width="1620" height="814" loading="lazy" alt=""></a>
+  </aside>
+</main>
+<footer class="band blue" id="contact">
+  <h2>Contact me</h2>
+  <p>Ask about one of my tools, or tell me about a site job that takes too long by hand.</p>
+  <p class="go"><a class="btn" href="mailto:satishgubbala2408@gmail.com">Email me</a><a class="btn quiet" href="../../Satish-Gubbala-CV.pdf" download>Download my CV</a><a class="btn quiet" href="https://www.linkedin.com/in/satishgubbala2408" rel="me noopener">LinkedIn</a><a class="btn quiet" href="https://github.com/satishgubbala2408" rel="me noopener">GitHub</a></p>
+  <p class="end">&copy; 2026 Satish Gubbala. This is my personal site. It does not speak for any company named here.</p>
+</footer>
+<script src="../../vendor/gsap.min.js"></script>
+<script src="../../vendor/ScrollTrigger.min.js"></script>
+<script src="../../vendor/SplitText.min.js"></script>
+<script src="../../vendor/lenis.min.js"></script>
+<script src="../../main.js"></script>
+</body>
+</html>
